@@ -1,58 +1,160 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
-
 <p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+  <img src="https://img.shields.io/badge/Laravel-13-red?style=for-the-badge&logo=laravel" alt="Laravel">
+  <img src="https://img.shields.io/badge/PHP-8.x-blue?style=for-the-badge&logo=php" alt="PHP">
+  <img src="https://img.shields.io/badge/MySQL-Database-orange?style=for-the-badge&logo=mysql" alt="MySQL">
+  <img src="https://img.shields.io/badge/Gemini-AI-green?style=for-the-badge&logo=google" alt="Gemini AI">
 </p>
 
-## About Laravel
+<h1 align="center">🔐 SecureCompliance</h1>
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+<p align="center">
+AI-Powered Cybersecurity & Compliance Management Platform
+</p>
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+<p align="center">
+Final Year Project (PFA) developed with Laravel 13, MySQL and Gemini AI.
+</p>
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+---
 
-## Learning Laravel
+## 🚀 About SecureCompliance
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+SecureCompliance is an intelligent cybersecurity and compliance management platform designed to help organizations analyze security incidents, assess risks, monitor compliance, and streamline collaboration between analysts and auditors.
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+The platform integrates Artificial Intelligence to automatically:
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+* Analyze security logs and incidents
+* Evaluate compliance status
+* Generate risk scores
+* Detect critical alerts
+* Produce security recommendations
+* Support review and validation workflows
 
-## Agentic Development
+---
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+## ✨ Main Features
+
+### 🤖 AI Security Analysis
+
+* Security log analysis
+* Incident analysis
+* Document analysis
+* General text analysis
+* AI-generated recommendations
+
+### 🔔 Alert Management
+
+* Automatic alert detection
+* Severity classification
+* Alert resolution workflow
+
+### 👥 Role-Based Access Control
+
+#### Administrator
+
+* User management
+* Global supervision
+* Audit logs
+* Dashboard monitoring
+
+#### Analyst
+
+* Submit analyses
+* Manage alerts
+* Process review tasks
+
+#### Auditor
+
+* Review analyses
+* Create review tasks
+* Validate corrections
+* Close review cycles
+
+### 📊 Dashboards & Reporting
+
+* Risk score distribution
+* Compliance monitoring
+* Analysis statistics
+* Task tracking
+
+---
+
+## 🛠️ Technologies
+
+* Laravel 13
+* PHP 8
+* MySQL
+* Tailwind CSS
+* JavaScript
+* Gemini AI API
+* Git & GitHub
+
+---
+
+## ⚙️ Installation
 
 ```bash
-composer require laravel/boost --dev
+git clone https://github.com/OUMAIMA774/SecureCompliance-.git
 
-php artisan boost:install
+cd SecureCompliance-
+
+composer install
+
+npm install
+
+cp .env.example .env
+
+php artisan key:generate
+
+php artisan migrate
+
+npm run build
+
+php artisan serve
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+---
 
-## Contributing
+## 📸 Application Preview
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+### Administrator Dashboard
 
-## Code of Conduct
+(Add screenshot here)
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+### Analyst Dashboard
 
-## Security Vulnerabilities
+(Add screenshot here)
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+### Auditor Dashboard
 
-## License
+(Add screenshot here)
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+### AI Analysis Interface
+
+(Add screenshot here)
+
+---
+
+## 🎓 Academic Context
+
+**Project:** Final Year Project (PFA)
+
+**Program:** Engineering Cycle – Data Science & Computer Engineering (IDSI)
+
+**Industrial Partner:** InnuCloud
+
+**Domain:** Cybersecurity, Compliance & Artificial Intelligence
+
+---
+
+## 👩‍💻 Author
+
+**Oumaima El Yamani**
+
+Engineering Student – Data Science & Computer Engineering (IDSI)
+
+---
+
+## 📄 License
+
+This project was developed for educational and research purposes as part of a Final Year Project.
