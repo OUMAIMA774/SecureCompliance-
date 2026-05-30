@@ -117,21 +117,25 @@ php artisan serve
 
 ## 📸 Application Preview
 
+### Welcome Page
+
+<img width="1366" height="728" alt="image" src="https://github.com/user-attachments/assets/54b0f67b-a3d1-4bbb-a3d9-8676cdcf0219" />
+
 ### Administrator Dashboard
 
-(Add screenshot here)
+<img width="1366" height="604" alt="image" src="https://github.com/user-attachments/assets/23533dc4-e0d3-4bf1-a671-f90940e30e0f" />
 
 ### Analyst Dashboard
 
-(Add screenshot here)
+<img width="1366" height="603" alt="image" src="https://github.com/user-attachments/assets/7147788d-1985-4d18-ad82-7d594c297b5b" />
 
 ### Auditor Dashboard
 
-(Add screenshot here)
+<img width="1353" height="612" alt="image" src="https://github.com/user-attachments/assets/6df84551-ddb9-4c64-a29f-179c625e96de" />
 
 ### AI Analysis Interface
 
-(Add screenshot here)
+<img width="1366" height="606" alt="image" src="https://github.com/user-attachments/assets/eb036da1-9096-482e-8b72-802a34f58fed" />
 
 ---
 
